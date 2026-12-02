@@ -139,6 +139,7 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- Services ---------- */
 .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc-grid--3{grid-template-columns:repeat(3,1fr)}
 .svc{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem 1.5rem;
   transition:.25s;position:relative;overflow:hidden}
 .section--alt .svc{background:var(--bg-3)}
